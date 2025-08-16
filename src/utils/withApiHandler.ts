@@ -2,6 +2,7 @@ import { NextRequest } from "next/server";
 import { error } from "@/utils/apiResponse";
 import { BUSINESS_STATUS_CODE } from "@/config/constants";
 
+// 統一作錯誤處理
 export function withApiHandler(
   handler: (req: NextRequest) => Promise<Response>,
   defaultStatus = BUSINESS_STATUS_CODE.ERROR,
